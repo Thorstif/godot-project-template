@@ -1,0 +1,13 @@
+{
+  "servers": {
+    "godot-docs": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["tsx", "${userHome}/Dev/Projects/godot-mcp/godot-doc-mcp/server/src/cli.ts"],
+      "env": {
+        "GODOT_DOC_DIR": "${workspaceFolder}/.godot-docs/doc",
+        "MCP_SERVER_LOG": "info"
+      }
+    }
+  }
+}
